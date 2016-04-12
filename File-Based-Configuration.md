@@ -54,4 +54,4 @@ installer tries to copy it to the "active" directory, where it obviously already
 exists, and an error is thrown.
 
 So, to make it work we have to do some directory swapping/obfuscation. I think
-we could still make it work.
+we could still make it work, but it's becoming much less attractive.
